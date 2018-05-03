@@ -1,18 +1,17 @@
-### Functional Component Hierarchy
-
+# General
 * Login/Create User
 * Main
- - Sidebar
- - Note List 
- - Header
- - Note Tool
+* Sidebar
+  - Note List 
+  - Header
+  - Note Tool
 
 
-### Login/Create User
+## Login/Create User
 *Login
-  *Create User 
+*Create User 
      -SessionButtonContainer + Session Button 
-
+![Sign Up Page](https://ibb.co/iQGADn)
 
 ### Main
   * Font Edit Component
