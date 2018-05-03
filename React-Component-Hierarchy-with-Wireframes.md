@@ -2,18 +2,31 @@
 
 * Login/Create User
 * Main
-** Sidebar
-** Note List 
-** Header
-** Note Tool
+ - Sidebar
+ - Note List 
+ - Header
+ - Note Tool
 
-### Login
+
+### Login/Create User
 *Login
-*Create User 
+  *Create User 
+     -SessionButtonContainer + Session Button 
 
-### Main 
+
+### Main
+  * Font Edit Component
+    -state = n/a
+  * Title Component
+    -state = title
+  * Body Component
+    -state = body
+
 #### SideBar
-*Icons
-*Logo
-*Slide Out Drawer
+* Buttons
+
+#### Slide Out Drawer
+* Filter
+* Note List
+* Edit Buttons
 
