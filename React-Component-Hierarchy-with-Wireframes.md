@@ -1,11 +1,18 @@
-# General
-* Login/Create User
-* Main
-* Sidebar
-  - Note List 
-  - Header
-  - Note Tool
-
+# REACT COMPONENTS
+* ROOT
+  * App
+    * SideBar
+      -Button
+    * Note List
+      -OrganizeNotes
+      -NoteDisplay
+      -NoteButtons
+    * NoteHeader
+      -NoteButtons
+    * Note
+      -NoteTools
+      -NoteTitle
+      -NoteBody
 
 ## Login/Create User
 *Login
