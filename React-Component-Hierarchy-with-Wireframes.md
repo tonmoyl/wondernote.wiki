@@ -2,17 +2,17 @@
 * ROOT
   * App
     * SideBar
-      -Button
+      - Button
     * Note List
-      -OrganizeNotes
-      -NoteDisplay
-      -NoteButtons
+      - OrganizeNotes
+      - NoteDisplay
+      - NoteButtons
     * NoteHeader
-      -NoteButtons
+      - NoteButtons
     * Note
-      -NoteTools
-      -NoteTitle
-      -NoteBody
+      - NoteTools
+      - NoteTitle
+      - NoteBody
 
 ## Login/Create User
 *Login
