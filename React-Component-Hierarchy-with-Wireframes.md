@@ -21,7 +21,7 @@
   - Components:
     * SessionButtonContainer (Logout) + SessionButton
   - State: session
-![Preview1](./Wireframes/slide_in.png)
+![SideBar](https://github.com/tonmoyl/wondernote/blob/master/Wireframes/side_bar.png)
 
 # NoteList
 * NoteList
@@ -30,11 +30,13 @@
     * ListNotes
     * AddNoteContainer 
   - State: organizedNotes, notes
+![SideBar](https://github.com/tonmoyl/wondernote/blob/master/Wireframes/slide_in.png)
 
 # NoteHeader
 * NoteHeader
   - EditButtonList
   - EditButtonItem
+![SideBar](https://github.com/tonmoyl/wondernote/blob/master/Wireframes/top_nav.png)
 
 # Note
 * Note
@@ -42,10 +44,10 @@
     - NoteToolItems
   - NoteTitle
   - NoteBody
-
+![SideBar](https://github.com/tonmoyl/wondernote/blob/master/Wireframes/main.png)
 
 # Login/Create User
 * Login
 * Create User 
      -SessionButtonContainer + Session Button 
-![Sign Up Page](https://ibb.co/iQGADn)
+![SideBar](https://github.com/tonmoyl/wondernote/blob/master/Wireframes/sign_up.png)
