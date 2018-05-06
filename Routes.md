@@ -1,31 +1,31 @@
 # HTML
-```javascript
+```text
 GET / StaticPagesController#root
 ```
 
 # API Endpoints
 ## users
-```javascript
+```text
 POST /api/users - sign up
 ```
 
 ## session
-```javascript
+```text
 POST /api/session - log in
 DELETE /api/session - log out
 ```
 
 ## notes
-```javascript
+```text
 GET /api/notes - returns relevant notes
-GET /api/notes/:id - returns note
+SHOW /api/notes/:id - returns note
 POST /api/notes - creates a note
 PATCH /api/notes/:id - edits a note
 DELETE /api/notes/:id - removes a note
 ```
 
 ## notebooks
-```javascript
+```text
 GET /api/notebooks - returns relevant notebooks
 GET /api/notebooks/:id - returns notebook
 POST /api/notebooks - creates a notebook
@@ -34,12 +34,12 @@ DELETE /api/notebooks/:id - removes a notebook
 ```
 
 ## tags
-```javascript
+```text
 POST /api/note/:id/upvote - tag a poem
 ```
 
 ## favorites
-```javascript
+```text
 GET /api/favorites/:id - returns favorite link
 POST /api/favorites - creates a favorite link
 DELETE /api/favorites/:id - removes a favorite link
@@ -49,13 +49,13 @@ DELETE /api/favorites/:id - removes a favorite link
 # Frontend Routes
 
 ## Session Pages
-```javascript
+```text
 /login
 /signup
 ```
 
 ## HomePage
-```javascript
+```text
 /note/:user_id - note show
 /note/new - create note
 /note/:id/edit - edit note
