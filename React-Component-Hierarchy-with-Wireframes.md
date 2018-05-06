@@ -13,26 +13,38 @@
       - NoteTools
       - NoteTitle
       - NoteBody
+* SignUp/Login
 
-## Login/Create User
-*Login
-*Create User 
+
+# SideBar
+* SideBar
+  - Components:
+    * SessionButtonContainer (Logout) + SessionButton
+  - State: session
+
+# NoteList
+* NoteList
+  - Components:
+    * OrganizeNotes
+    * ListNotes
+    * AddNoteContainer 
+  - State: organizedNotes, notes
+
+# NoteHeader
+* NoteHeader
+  - EditButtonList
+  - EditButtonItem
+
+# Note
+* Note
+  - NoteTools
+    - NoteToolItems
+  - NoteTitle
+  - NoteBody
+
+
+# Login/Create User
+* Login
+* Create User 
      -SessionButtonContainer + Session Button 
 ![Sign Up Page](https://ibb.co/iQGADn)
-
-### Main
-  * Font Edit Component
-    -state = n/a
-  * Title Component
-    -state = title
-  * Body Component
-    -state = body
-
-#### SideBar
-* Buttons
-
-#### Slide Out Drawer
-* Filter
-* Note List
-* Edit Buttons
-
