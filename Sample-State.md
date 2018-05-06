@@ -7,6 +7,7 @@
         user_id: 7,
         body: "String",
         name: "First Note"
+        tags: [1,4,6] #Array of tag_ids
       }
     }
     users: {
@@ -20,14 +21,6 @@
         id: 8,
         user_id: 3,
         name: "First Notebook"
-      }
-    }
-    tags: {
-      9: {
-        id: 9,
-        user_id: 4,
-        name: "Tutorial",
-        note_id: 3
       }
     }
     favorites: {
