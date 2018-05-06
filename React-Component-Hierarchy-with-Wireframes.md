@@ -21,6 +21,7 @@
   - Components:
     * SessionButtonContainer (Logout) + SessionButton
   - State: session
+![Preview1](./Wireframes/slide_in.png)
 
 # NoteList
 * NoteList
