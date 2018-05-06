@@ -17,7 +17,7 @@ Approximate duration: 4 days
 ### 5. Search through Tags
 Approximate duration: 3 days
 
-### 6. Rick-text-editing
+### 6. Rich-text-editing
 Approximate duration: 3 days
 
 ### 7. Production README
