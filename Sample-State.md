@@ -1,3 +1,4 @@
+```javascript
 {
   entities: {
     notes: {
@@ -38,3 +39,4 @@
     }
   }
 }
+```
