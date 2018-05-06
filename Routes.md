@@ -56,14 +56,19 @@ DELETE /api/favorites/:id - removes a favorite link
 
 ## HomePage
 ```text
-/note/:user_id - note show
+/notes - view all notes
 /note/new - create note
 /note/:id/edit - edit note
 /note/:id/delete - delete note
+/notebooks - view all notebooks
 /notebook/new - create a new notebook
-/notebook/id - notebook show
-/notebook/id/edit - edit notes in notebook
+/notebook/id - notebook show (displays notebook's notes)
+/notebook/id/edit - edit notebook
+/notebooks/:id/notes  - note show
 /notebook/create - post new notebook 
 /favorite/create - create new favorite
 /favorite/delete - delete favorite
+/favorites - show all favorites
+/tags/create - create new tag 
+/tags/:id/delete - delete tag
 ```
