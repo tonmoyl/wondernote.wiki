@@ -37,7 +37,7 @@ POST /api/note/:id/tag- tag a note
 DELETE /api/note/:id/tag - delete a tag
 ```
 
-## favorites
+## shortcuts
 ```text
 GET /api/favorites/:id - returns favorite link
 POST /api/favorites - creates a favorite link
@@ -58,7 +58,7 @@ DELETE /api/favorites/:id - removes a favorite link
 /notes - view all notes
 /note/new - create note
 /note/:id/edit - edit note
-/note/:id/delete - delete note
+/note/:id/tags - view all tags for specific note
 /notebooks - view all notebooks
 /notebook/id - notebook show (displays notebook's notes)
 /notebook/id/edit - edit notebook
