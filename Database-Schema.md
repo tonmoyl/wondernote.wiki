@@ -17,7 +17,6 @@ Included for all tables:
 |   column name    | data type |           details         |
 | ---------------- | --------- | ------------------------- |
 |        id        | integer   | not null, primary key     |
-|    author_id     | integer   | not null, indexed         |
 |      title       |  string   | not null                  |
 |        body      |   text    | not null                  |
 |   notebook_id    | integer   | not null, indexed         |
@@ -44,11 +43,3 @@ Included for all tables:
 |     user_id      |  integer  | not null, indexed         |
 |     note_id      |  integer  | not null, indexed         |
 
-## alarms
-|   column name    | data type |           details         |
-| ---------------- | --------- | ------------------------- |
-|        id        |  integer  | not null, primary key     |
-|      title       |  string   | not null, indexed         |
-|       due        |  datetime | not null                  |
-|     user_id      |  integer  | not null                  |
-|     note_id      |  integer  | not null                  |
