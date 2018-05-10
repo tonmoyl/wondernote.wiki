@@ -19,6 +19,7 @@ Included for all tables:
 |        id        | integer   | not null, primary key     |
 |      title       |  string   | not null                  |
 |        body      |   text    | not null                  |
+|     user_id      | integer   | not null, indexed         |
 |   notebook_id    | integer   | not null, indexed         |
 
 ## notebooks
